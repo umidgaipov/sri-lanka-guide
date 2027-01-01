@@ -1,0 +1,6 @@
+docs/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.agents/
+node_modules/
